@@ -58,12 +58,12 @@ export class App {
         { tag: 'h3', text: 'Prodapt Solutions', delay: 8 },
         { tag: 'p-small', text: 'Assoc. SE (Aug 22 - Oct 24)', delay: 9 },
         { tag: 'br', delay: 10 },
-        { tag: 'bullet', text: 'Mosaic One App (Micro-FE)', delay: 10 },
-        { tag: 'bullet', text: 'Custom reusable components', delay: 11 },
-        { tag: 'bullet', text: 'Cypress & Unit Tests', delay: 12 },
-        { tag: 'br', delay: 13 },
-        { tag: 'h3', text: 'Prodapt Intern', delay: 13 },
-        { tag: 'p-last', text: 'Angular (Apr - Jul 22)', delay: 14 }
+        { tag: 'bullet', text: 'Mosaic One App (Micro-FE)', delay: 11 },
+        { tag: 'bullet', text: 'Custom reusable components', delay: 12 },
+        { tag: 'bullet', text: 'Cypress & Unit Tests', delay: 13 },
+        { tag: 'br', delay: 14 },
+        { tag: 'h3', text: 'Prodapt Intern', delay: 14 },
+        { tag: 'p-last', text: 'Angular (Apr - Jul 22)', delay: 15 }
       ]
     }
   ];

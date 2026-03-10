@@ -7,7 +7,7 @@
   max-width: 0; /* Start hidden */
   border-right: 0.15em solid transparent;
   animation:
-    typing 0.5s steps(40, end) forwards,
+    typing 0.5s steps(40, end) both,
     blink-caret 0.75s step-end infinite,
     hide-caret 0.1s forwards;
 }
@@ -48,9 +48,13 @@
   animation-delay: 17.5s, 17.5s;
 }
 .delay-10 {
-  animation:
+  animation-delay: 17.5s, 17.5s, 0s;
+}
+.delay-10 {
+  animation: 
     typing 1.5s steps(40, end) forwards,
-    blink-caret 0.75s step-end infinite !important;
+    blink-caret 0.75s step-end infinite,
+    hide-caret-initial 17.5s forwards;
 }
 .delay-11 {
   animation-delay: 19.2s, 19.2s, 20.7s;
@@ -62,12 +66,16 @@
   animation-delay: 22.6s, 22.6s, 24.1s;
 }
 .delay-14 {
-  animation-delay: 24.3s, 24.3s;
+  animation-delay: 24.3s, 24.3s, 25.8s;
 }
-.delay-14 {
-  animation:
+.delay-15 {
+  animation-delay: 26s, 26s, 0s;
+}
+.delay-15 {
+  animation: 
     typing 1.5s steps(40, end) forwards,
-    blink-caret 0.75s step-end infinite !important;
+    blink-caret 0.75s step-end infinite,
+    hide-caret-initial 26s forwards;
 }
 
 /* The typing animation */
@@ -95,4 +103,9 @@
   to {
     border-color: transparent;
   }
+}
+
+@keyframes hide-caret-initial {
+  from { border-right-color: transparent; }
+  to { border-right-color: transparent; }
 }
