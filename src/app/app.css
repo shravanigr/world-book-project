@@ -1,59 +1,98 @@
-@import "tailwindcss";
-
 /* Typewriter Effect Container */
 .typewriter-text {
   overflow: hidden;
   white-space: nowrap;
-  margin: 0; 
+  margin: 0;
   width: fit-content;
   max-width: 0; /* Start hidden */
   border-right: 0.15em solid transparent;
-  animation: 
+  animation:
     typing 0.5s steps(40, end) forwards,
     blink-caret 0.75s step-end infinite,
     hide-caret 0.1s forwards;
 }
 
 /* Delays for each line (1.5s per line typing + some pause) */
-.delay-0 { animation-delay: 0.5s, 0.5s, 2.0s; }
-.delay-1 { animation-delay: 2.2s, 2.2s, 3.7s; }
-.delay-2 { animation-delay: 3.9s, 3.9s, 5.4s; }
-.delay-3 { animation-delay: 5.6s, 5.6s, 7.1s; }
-.delay-4 { animation-delay: 7.3s, 7.3s, 8.8s; }
-.delay-5 { animation-delay: 9.0s, 9.0s, 10.5s; }
-.delay-6 { animation-delay: 10.7s, 10.7s, 12.2s; }
-.delay-7 { animation-delay: 12.4s, 12.4s, 13.9s; }
-.delay-8 { animation-delay: 14.1s, 14.1s, 15.6s; }
-.delay-9 { animation-delay: 15.8s, 15.8s, 17.3s; }
+.delay-0 {
+  animation-delay: 0.5s, 0.5s, 2s;
+}
+.delay-1 {
+  animation-delay: 2.2s, 2.2s, 3.7s;
+}
+.delay-2 {
+  animation-delay: 3.9s, 3.9s, 5.4s;
+}
+.delay-3 {
+  animation-delay: 5.6s, 5.6s, 7.1s;
+}
+.delay-4 {
+  animation-delay: 7.3s, 7.3s, 8.8s;
+}
+.delay-5 {
+  animation-delay: 9s, 9s, 10.5s;
+}
+.delay-6 {
+  animation-delay: 10.7s, 10.7s, 12.2s;
+}
+.delay-7 {
+  animation-delay: 12.4s, 12.4s, 13.9s;
+}
+.delay-8 {
+  animation-delay: 14.1s, 14.1s, 15.6s;
+}
+.delay-9 {
+  animation-delay: 15.8s, 15.8s, 17.3s;
+}
 /* Leave the last caret blinking */
-.delay-10 { animation-delay: 17.5s, 17.5s; }
 .delay-10 {
-  animation: 
+  animation-delay: 17.5s, 17.5s;
+}
+.delay-10 {
+  animation:
     typing 1.5s steps(40, end) forwards,
     blink-caret 0.75s step-end infinite !important;
 }
-.delay-11 { animation-delay: 19.2s, 19.2s, 20.7s; }
-.delay-12 { animation-delay: 20.9s, 20.9s, 22.4s; }
-.delay-13 { animation-delay: 22.6s, 22.6s, 24.1s; }
-.delay-14 { animation-delay: 24.3s, 24.3s; }
+.delay-11 {
+  animation-delay: 19.2s, 19.2s, 20.7s;
+}
+.delay-12 {
+  animation-delay: 20.9s, 20.9s, 22.4s;
+}
+.delay-13 {
+  animation-delay: 22.6s, 22.6s, 24.1s;
+}
 .delay-14 {
-  animation: 
+  animation-delay: 24.3s, 24.3s;
+}
+.delay-14 {
+  animation:
     typing 1.5s steps(40, end) forwards,
     blink-caret 0.75s step-end infinite !important;
 }
 
 /* The typing animation */
 @keyframes typing {
-  from { max-width: 0; }
-  to { max-width: 100%; }
+  from {
+    max-width: 0;
+  }
+  to {
+    max-width: 100%;
+  }
 }
 
 /* The typewriter cursor animation */
 @keyframes blink-caret {
-  from, to { border-color: transparent; }
-  50% { border-color: #2e2218; }
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: #2e2218;
+  }
 }
 
 @keyframes hide-caret {
-  to { border-color: transparent; }
+  to {
+    border-color: transparent;
+  }
 }
